@@ -1,26 +1,32 @@
-# Social Media Assistant Bot
+# SocialMediaBot
 
-A Telegram bot that helps automate social media content publishing.
+A Telegram bot that uploads videos directly to YouTube.
 
-## Current Features
+## Features
 
-- Telegram Bot Integration
-- /start Command
-- Receive Video Uploads
-- Save Videos Locally
-
-## Planned Features
-
-- Upload to YouTube
-- Upload to Instagram
-- AI Generated Titles
-- AI Generated Descriptions
-- AI Hashtag Generator
-- Post Scheduling
-- Upload History
+- Receive videos from Telegram
+- Custom video title
+- Privacy selection (Public, Private, Unlisted)
+- Automatic YouTube upload
+- OAuth authentication
+- Auto cleanup of uploaded files
 
 ## Tech Stack
 
 - Python
-- python-telegram-bot
 - Telegram Bot API
+- YouTube Data API v3
+- GitHub
+
+## Setup
+
+1. Clone repository
+2. Install requirements
+
+pip install -r requirements.txt
+
+3. Create .env
+4. Add Google OAuth credentials
+5. Run
+
+python src/main.py
