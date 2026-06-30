@@ -1,0 +1,7 @@
+.venv/
+.env
+credentials/
+token.json
+uploads/
+__pycache__/
+*.pyc
